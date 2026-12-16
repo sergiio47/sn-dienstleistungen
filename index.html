@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SN Dienstleistungen – Gebäudereinigung und Hausmeisterservice in Duisburg und Umgebung. Zuverlässig, flexibel und professionell seit 2024.">
+  <meta name="theme-color" content="#102a43">
+  <title>SN Dienstleistungen | Gebäudereinigung & Hausmeisterservice</title>
+  <style>
+    :root{--navy:#102a43;--navy2:#183e5b;--blue:#1677a8;--gold:#e3b34b;--ink:#172b3a;--muted:#607487;--paper:#f4f7fa;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+    header{background:rgba(16,42,67,.97);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #07182730}
+    .nav{height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px;font-size:1.1rem}.brand-logo{width:66px;height:66px;object-fit:cover;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 10px #0003}.brand-copy{display:block}.brand-copy small{display:block;color:#cbd8e3;font-size:.62rem;letter-spacing:1.2px;font-weight:500;text-transform:uppercase;margin-top:3px}.service{overflow:hidden;padding:0 0 22px}.service h3,.service p{margin-left:22px;margin-right:22px}.service p{margin-bottom:0}.service-photo{display:block;width:100%;height:180px;object-fit:cover;margin-bottom:20px}
+    nav{display:flex;gap:25px;align-items:center;font-size:.94rem}nav a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-block;background:var(--gold);color:#172b3a;padding:12px 19px;border-radius:6px;font-weight:700}
+    .hero{background:linear-gradient(115deg,rgba(9,31,50,.80),rgba(17,67,99,.62)),url("assets/sn-profilbild.webp") center 42%/cover no-repeat;color:white;padding:100px 0 94px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-140px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+    .hero-content{max-width:760px;position:relative;z-index:1}.eyebrow{color:var(--gold);font-size:.82rem;text-transform:uppercase;letter-spacing:2px;font-weight:700}
+    h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.06;margin:18px 0 20px;letter-spacing:-1.5px}h1 em{font-style:normal;color:var(--gold)}
+    .hero p{font-size:1.16rem;color:#e2ebf2;max-width:650px;margin-bottom:30px}.btn.secondary{background:transparent;color:#fff;border:1px solid #ffffff8a;margin-left:10px}
+    .trust{background:var(--paper);padding:22px 0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.trust strong{display:block;color:var(--navy);font-size:1.05rem}.trust span{font-size:.9rem;color:var(--muted)}
+    section{padding:78px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;color:var(--navy);margin:10px 0 14px;letter-spacing:-.7px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{border:1px solid #e1e8ee;border-radius:10px;padding:25px;background:#fff;box-shadow:0 8px 24px #102a4309}.service .symbol{width:44px;height:44px;border-radius:9px;background:#e8f3f8;color:var(--blue);display:grid;place-items:center;font-size:1.3rem;margin-bottom:17px}.service h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}.service p{margin:0;color:var(--muted);font-size:.94rem}
+    .about{background:var(--paper)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--navy);color:white;border-radius:14px;padding:35px;min-height:290px;display:flex;flex-direction:column;justify-content:center}.about-panel .big{font-size:3.2rem;color:var(--gold);font-weight:800;line-height:1}.about-panel p{color:#d8e4ed}.checklist{padding:0;list-style:none}.checklist li{margin:12px 0;padding-left:28px;position:relative}.checklist li:before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800}
+    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{border-top:3px solid var(--gold);padding:20px 4px}.step b{color:var(--blue);font-size:.82rem;letter-spacing:1px}.step h3{color:var(--navy);margin:7px 0}
+    .contact{background:var(--navy);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d4e0e9}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start}.contact-info h3{font-size:1.35rem;margin-top:0}.contact-info p{color:#d4e0e9}.contact-line{padding:14px 0;border-bottom:1px solid #ffffff25}.contact-line small{display:block;color:#a9c0d0;text-transform:uppercase;letter-spacing:1px;font-size:.72rem}.contact-line a{font-size:1.08rem;font-weight:700}
+    form{background:white;color:var(--ink);padding:28px;border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:14px}form label{font-size:.84rem;font-weight:700;color:var(--navy)}form input,form select,form textarea{display:block;width:100%;margin-top:6px;border:1px solid #d5dfe7;border-radius:6px;padding:12px;font:inherit;background:#fff}form textarea{min-height:115px;resize:vertical}.full{grid-column:1/-1}form button{border:0;cursor:pointer;font:inherit;width:100%;margin-top:4px}.fine{font-size:.75rem;color:#6b7c8b;font-weight:400}
+    footer{background:#0b1e2d;color:#c5d3dd;padding:25px 0;font-size:.84rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:white}
+    @media(max-width:800px){nav{gap:12px;font-size:.82rem}.nav-cta{display:none}.services{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}}
+    @media(max-width:560px){.nav{height:auto;min-height:70px;align-items:flex-start;padding:12px 0;flex-direction:column;gap:10px}.brand-logo{width:58px;height:58px}nav{width:100%;overflow:auto;padding-bottom:4px;white-space:nowrap}.hero{padding:75px 0}.btn.secondary{margin:10px 0 0}.trust-grid{grid-template-columns:1fr;gap:12px}.services,.process{grid-template-columns:1fr}section{padding:60px 0}form{grid-template-columns:1fr;padding:20px}.full{grid-column:auto}.footer-inner{flex-direction:column}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#start"><img class="brand-logo" src="assets/sn-profilbild.webp" alt="SN Dienstleistungen – Firmenlogo"><span class="brand-copy">SN DIENSTLEISTUNGEN<small>Sauberkeit auf höchstem Niveau</small></span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a><a href="#unternehmen">Unternehmen</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a><a href="#impressum">Impressum</a>
+    </nav>
+    <a class="nav-cta" href="#kontakt">Anfrage senden</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="start">
+    <div class="wrap hero-content">
+      <div class="eyebrow">Ihr zuverlässiger Partner in Duisburg & Umgebung</div>
+      <h1>Saubere Lösungen.<br><em>Starker Service.</em></h1>
+      <p>SN Dienstleistungen steht für professionelle Gebäudereinigung und zuverlässigen Hausmeisterservice. Wir kümmern uns sorgfältig um Ihre Immobilien – flexibel, verbindlich und mit Blick fürs Detail.</p>
+      <a class="btn" href="#kontakt">Jetzt unverbindlich anfragen</a>
+      <a class="btn secondary" href="#leistungen">Unsere Leistungen</a>
+    </div>
+  </section>
+  <div class="trust"><div class="wrap trust-grid">
+    <div><strong>Seit 2024 tätig</strong><span>Erfahrung und persönlicher Einsatz</span></div>
+    <div><strong>Duisburg & Umgebung</strong><span>Regional im Einsatz</span></div>
+    <div><strong>Flexibel & zuverlässig</strong><span>Feste Abläufe und klare Absprachen</span></div>
+  </div></div>
+  <section id="leistungen">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Was wir für Sie tun</div><h2>Unsere Leistungen</h2><p>Von der regelmäßigen Reinigung bis zur praktischen Unterstützung rund um Ihre Immobilie – Sie erhalten passende Dienstleistungen aus einer Hand.</p></div>
+      <div class="services">
+        <article class="service"><img class="service-photo" src="assets/grundreinigung.webp" alt="Professionelle Gebäudereinigung"><h3>Gebäudereinigung</h3><p>Gründliche Reinigung von Immobilien und gemeinschaftlich genutzten Bereichen – zuverlässig nach vereinbartem Leistungsverzeichnis.</p></article>
+        <article class="service"><img class="service-photo" src="assets/treppenhaus.webp" alt="Reinigung eines Treppenhauses"><h3>Treppenhausreinigung</h3><p>Gepflegte Eingangsbereiche, Flure und Treppenhäuser für einen ordentlichen Gesamteindruck Ihrer Immobilie.</p></article>
+        <article class="service"><img class="service-photo" src="assets/buero.webp" alt="Reinigung eines modernen Büros"><h3>Büro- & Praxisreinigung</h3><p>Saubere Arbeits- und Empfangsbereiche mit abgestimmten Reinigungsintervallen und klaren Zuständigkeiten.</p></article>
+        <article class="service"><img class="service-photo" src="assets/glas.webp" alt="Professionelle Glas- und Fensterreinigung"><h3>Glas- & Fensterreinigung</h3><p>Streifenfreie Pflege von Glasflächen und Fenstern – Umfang und Zugänglichkeit stimmen wir vorab mit Ihnen ab.</p></article>
+        <article class="service"><img class="service-photo" src="assets/hausmeister.webp" alt="Hausmeister bei einer kleinen Reparatur"><h3>Hausmeisterservice</h3><p>Kontrollgänge, kleinere Reparaturen, Malerarbeiten und praktische Unterstützung im laufenden Objektbetrieb.</p></article>
+        <article class="service"><img class="service-photo" src="assets/treppenhaus.webp" alt="Gepflegter und sicherer Eingangsbereich"><h3>Winterdienst</h3><p>Vereinbarte Räum- und Streuleistungen für sichere Zugänge und Wege während der Wintersaison.</p></article>
+        <article class="service"><img class="service-photo" src="assets/grundreinigung.webp" alt="Intensive Grundreinigung"><h3>Bau- & Grundreinigung</h3><p>Reinigung nach Bau-, Renovierungs- oder Umbauarbeiten sowie intensive Grundreinigungen nach Absprache.</p></article>
+        <article class="service"><img class="service-photo" src="assets/hausmeister.webp" alt="Praktische Objektarbeiten"><h3>Entrümpelung & Entsorgung</h3><p>Unterstützung bei Räumungen und der fachgerechten Organisation der Entsorgung nach vorheriger Abstimmung.</p></article>
+        <article class="service"><img class="service-photo" src="assets/ferienwohnung.webp" alt="Vorbereitung einer Ferienwohnung"><h3>Ferienwohnungen & Airbnb</h3><p>Reinigung und Vorbereitung von Ferienunterkünften – inklusive abgestimmter Wechsel- und Wäscheleistungen.</p></article>
+        <article class="service"><img class="service-photo" src="assets/hausmeister.webp" alt="Objektbetreuung und Hausmeisterservice"><h3>Mülltonnenservice</h3><p>Bereitstellen und Zurückstellen von Mülltonnen nach den Abfuhrterminen Ihres Objekts.</p></article>
+        <article class="service"><img class="service-photo" src="assets/buero.webp" alt="Gewerbliche Unterhaltsreinigung"><h3>Kita-, Schul- & Industriereinigung</h3><p>Objektbezogene Reinigungskonzepte für unterschiedliche gewerbliche und öffentliche Einrichtungen.</p></article>
+        <article class="service"><img class="service-photo" src="assets/glas.webp" alt="Professionelle Objektpflege"><h3>Weitere Objektleistungen</h3><p>Sie benötigen eine besondere Leistung? Sprechen Sie uns an – wir prüfen gemeinsam eine passende Lösung.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="unternehmen">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">SN Dienstleistungen</div><h2>Ein Ansprechpartner. Klare Absprachen. Saubere Arbeit.</h2>
+        <p>Wir sind ein Duisburger Dienstleistungsunternehmen und seit 2024 für Kunden in Duisburg und Umgebung tätig. Unser Anspruch ist es, Immobilien zuverlässig zu betreuen und vereinbarte Leistungen sorgfältig umzusetzen.</p>
+        <ul class="checklist"><li>Persönliche und unkomplizierte Kommunikation</li><li>Individuell abgestimmte Reinigungs- und Objektpläne</li><li>Flexible Einsatzplanung und Vertretungsmöglichkeiten</li><li>Transparente Angebote und nachvollziehbare Leistungen</li></ul>
+      </div>
+      <div class="about-panel"><div class="big">SN</div><h3>Sauberkeit auf höchstem Niveau</h3><p>Ob einzelner Auftrag oder laufende Objektbetreuung: Wir legen Wert auf Zuverlässigkeit, Sorgfalt und eine langfristige Zusammenarbeit.</p></div>
+    </div>
+  </section>
+  <section id="ablauf">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Einfach & transparent</div><h2>So funktioniert die Zusammenarbeit</h2><p>Von der ersten Anfrage bis zur regelmäßigen Betreuung halten wir die Abstimmung unkompliziert.</p></div>
+      <div class="process">
+        <div class="step"><b>01 / ANFRAGE</b><h3>Sie schildern Ihren Bedarf</h3><p>Teilen Sie uns Objektart, Standort und gewünschte Leistungen mit – gern auch mit Fotos oder Videos.</p></div>
+        <div class="step"><b>02 / ABSTIMMUNG</b><h3>Wir erstellen Ihr Angebot</h3><p>Wir klären Umfang, Häufigkeit und Besonderheiten und erstellen ein transparentes, individuelles Angebot.</p></div>
+        <div class="step"><b>03 / UMSETZUNG</b><h3>Wir legen zuverlässig los</h3><p>Nach Ihrer Freigabe stimmen wir den Start und die konkreten Abläufe mit Ihnen ab.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="kontakt">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Kontakt</div><h2>Fordern Sie Ihr unverbindliches Angebot an</h2><p>Beschreiben Sie kurz Ihr Objekt und Ihren Bedarf. Wir melden uns bei Ihnen zurück.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Wir freuen uns auf Ihre Anfrage.</h3><p>Sie können uns telefonisch oder per E-Mail erreichen. Für eine schnelle Einschätzung helfen Angaben zum Standort, zur Objektgröße und zu den gewünschten Leistungen.</p>
+          <div class="contact-line"><small>Telefon</small><a href="tel:+491637974777">0163 7974777</a></div>
+          <div class="contact-line"><small>E-Mail</small><a href="mailto:s.ndienstleistungen@hotmail.com">s.ndienstleistungen@hotmail.com</a></div>
+          <div class="contact-line"><small>Einsatzgebiet</small><strong>Duisburg und Umgebung</strong></div>
+        </div>
+        <form id="requestForm">
+          <label>Name / Unternehmen<input name="name" autocomplete="name" required placeholder="Ihr Name oder Firmenname"></label>
+          <label>Telefon<input name="phone" autocomplete="tel" placeholder="Ihre Telefonnummer"></label>
+          <label class="full">E-Mail-Adresse<input name="email" type="email" autocomplete="email" required placeholder="name@beispiel.de"></label>
+          <label>Objektstandort<input name="location" placeholder="Ort / Straße"></label>
+          <label>Gewünschte Leistung<select name="service"><option>Bitte auswählen</option><option>Gebäudereinigung</option><option>Treppenhausreinigung</option><option>Büro- / Praxisreinigung</option><option>Glas- / Fensterreinigung</option><option>Hausmeisterservice</option><option>Winterdienst</option><option>Bau- / Grundreinigung</option><option>Ferienwohnung / Airbnb</option><option>Entrümpelung / Entsorgung</option><option>Sonstiges</option></select></label>
+          <label class="full">Ihre Nachricht<textarea name="message" placeholder="Beschreiben Sie kurz Ihr Objekt, die Größe und den gewünschten Umfang."></textarea></label>
+          <div class="full"><button class="btn" type="submit">Anfrage per E-Mail vorbereiten</button><div class="fine">Beim Absenden öffnet sich Ihr E-Mail-Programm mit Ihrer Anfrage. Es werden über diese Webseite keine Daten automatisch gespeichert.</div></div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section id="impressum" class="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Rechtliche Angaben</div><h2>Impressum</h2></div>
+      <div style="max-width:760px;margin:auto;background:#fff;border:1px solid #e1e8ee;border-radius:10px;padding:26px">
+        <h3>Angaben gemäß § 5 DDG</h3>
+        <p><strong>SN Dienstleistungen</strong><br>
+        Inhaber: Nainte Chasan<br>
+        Geschäftsanschrift:<br>Eigenstraße 67A<br>47053 Duisburg</p>
+        <h3>Kontakt</h3>
+        <p>Telefon: <a href="tel:+491637974777">0163 7974777</a><br>
+        E-Mail: <a href="mailto:s.ndienstleistungen@hotmail.com">s.ndienstleistungen@hotmail.com</a></p>
+        <p><strong>Unternehmensform:</strong> Einzelunternehmen</p>
+        <p class="fine">Weitere Angaben, etwa eine Umsatzsteuer-Identifikationsnummer oder ein Registereintrag, werden ergänzt, sofern sie tatsächlich vorhanden bzw. erforderlich sind.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>SN Dienstleistungen</strong> · Sauberkeit auf höchstem Niveau</div><div>© <span id="year">2026</span> SN Dienstleistungen · <a href="mailto:s.ndienstleistungen@hotmail.com">Kontakt</a> · <a href="#impressum">Impressum</a></div></div></footer>
+<script>
+document.getElementById('requestForm').addEventListener('submit',function(e){
+  e.preventDefault();const d=new FormData(this);
+  const subject=encodeURIComponent('Anfrage über die Webseite – SN Dienstleistungen');
+  const body=encodeURIComponent(
+    'Name / Unternehmen: '+(d.get('name')||'')+'\nTelefon: '+(d.get('phone')||'')+
+    '\nE-Mail: '+(d.get('email')||'')+'\nObjektstandort: '+(d.get('location')||'')+
+    '\nLeistung: '+(d.get('service')||'')+'\n\nNachricht:\n'+(d.get('message')||'')
+  );
+  window.location.href='mailto:s.ndienstleistungen@hotmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body>
+</html>
